@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="static/parot.jpeg" type="image/png">
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+    <form action="">
+        <fieldset style="width: 500px;">
+            <legend>Personal Information</legend>
+        <label for="fname">Full Name</label>
+        <input type="text" name="fname" id="fname" required> <br><br>
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email"><br><br>
+        <label for="pass">Password</label>
+        <input type="password" name="pass" id="pass"> <br><br>
+        <label for="dob">Date of birth</label>
+        <input type="date" name="dob" id="dob"><br><br>
+        <label >Gender</label> <br><br>
+        <label for="F">Female</label>
+        <!--radio button, value is the data to be sent to the database and id is uique identifier, name is used to group-->
+        <input type="radio" value="Female" id="F" name="gender">
+        <label for="M">Male</label>
+        <input type="radio" value="Male" id="M" name="gender"> <br><br>
+        </fieldset>
+        <fieldset style="width: 500px; margin-bottom: 30px; margin-top: 30px;">
+        <!--Checkbox-->
+        <legend>Academic Information</legend>
+        <label >Interests</label><br><br>
+        <label for="R">Interests</label>
+        <input type="checkbox" value="reading" id="R" >
+        <label for="p">Programming</label>
+        <input type="checkbox" value="Programming" id="p" >
+        <label for="s">Swimming</label>
+        <input type="checkbox" value="Swimming" id="s" ><br><br>
+        <!--Dropdown for selection-->
+        <label for="course">Course</label>
+        <select name="" id="course">
+            <option value="Web Development">Web Development</option>
+            <option value="Cyber Security">Cyber Security</option>
+            <option value="datascience">Datascience</option>
+            <option value="ai">Artificial Inteligence</option>
+            <option value="data analyst">Data Analysim</option>
+        </select><br><br>
+        </fieldset>
+        <textarea cols="30" rows="10" placeholder="Tell us about yourself">Tell us about yourself</textarea><br><br>
+        <label for="File">Upload Filles</label><br><br>
+        <input type="file" id="file" accept=".jpg,.jpeng,.png"><br>
+
+
+        <button type="reset">Clear Form</button><br>
+        <button type="submit">Register</button>
+        
+    </form>
+
+</body>
+</html>

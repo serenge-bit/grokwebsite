@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+    <style>
+        table{
+            border: 1px solid rgb(238, 170, 232);
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: beige;
+            margin: 20px auto;
+            width: 50%;
+
+        }
+        td{
+            border: 1px solid purple;
+        }
+        th{
+            color: rgb(200, 125, 12);
+            background-color: blanchedalmond;
+            padding: 8xp;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="color: bisque;text-align: center;">Student table</h2>
+    <table>
+        <!--First row. it uses tdh as a header to the table-->
+        <tr>
+            <Th>NAME</Th>
+            <TH>AGE</TH>
+            <th>COURSE</th>
+        </tr>
+        <!--Second row, we are not in a header so we use td-->
+        <tr>
+            <td>Steve</td>
+            <td>20</td>
+            <td>Web Development</td>
+        </tr>
+        <!--Third row-->
+        <tr>
+            <td>Joel</td>
+            <td>18</td>
+            <td>Cyber Security</td>
+        </tr>
+        <!--Fourth row-->
+        <tr>
+            <td>Lauren</td>
+            <td>21</td>
+            <td rowspan="2">Data Science</td>
+        </tr>
+        <!--Fifth row-->
+        <tr>
+            <td>Michael</td>
+            <td>24</td>
+        </tr>
+    </table>
+</body>
+</html>
